@@ -1,15 +1,15 @@
 allowBuilds:
-  '@fortawesome/fontawesome-common-types': set this to true or false
+  '@fortawesome/fontawesome-common-types': true
   '@fortawesome/fontawesome-svg-core': set this to true or false
-  '@fortawesome/free-brands-svg-icons': set this to true or false
-  '@fortawesome/free-regular-svg-icons': set this to true or false
-  '@fortawesome/free-solid-svg-icons': set this to true or false
-  '@parcel/watcher': set this to true or false
-  core-js: set this to true or false
-  core-js-pure: set this to true or false
+  '@fortawesome/free-brands-svg-icons': true
+  '@fortawesome/free-regular-svg-icons': true
+  '@fortawesome/free-solid-svg-icons': true
+  '@parcel/watcher': true
+  core-js: true
+  core-js-pure: true
   ejs: set this to true or false
-  es5-ext: set this to true or false
-  fsevents: set this to true or false
+  es5-ext: true
+  fsevents: true
 overrides:
   '@babel/core@<=7.29.0': ^7.29.6
   '@tootallnate/once@<2.0.1': ^2.0.1
@@ -71,19 +71,19 @@ overrides:
   shell-quote@>=1.6.3 <=1.7.2: ^1.7.3
   svgo@>=1.0.0 <2.8.3: ^2.8.3
   svgo@>=1.0.0 <2.8.4: ^2.8.4
-  tar@<7.5.7: ^7.5.8
-  tar@<7.5.8: ^7.5.8
-  tar@<8.0.0: ^8.0.0
+  tar@<7.5.7: ^8.0.2
+  tar@<7.5.8: ^8.0.2
+  tar@<8.0.0: ^8.0.2
   tar@<8.0.2: ^8.0.2
-  tar@<=7.5.10: ^7.5.11
-  tar@<=7.5.15: ^7.5.16
-  tar@<=7.5.16: ^7.5.17
-  tar@<=7.5.17: ^7.5.18
-  tar@<=7.5.18: ^7.5.19
-  tar@<=7.5.2: ^7.5.8
-  tar@<=7.5.20: ^7.5.21
-  tar@<=7.5.3: ^7.5.8
-  tar@<=7.5.9: ^7.5.10
+  tar@<=7.5.10: ^8.0.2
+  tar@<=7.5.15: ^8.0.2
+  tar@<=7.5.16: ^8.0.2
+  tar@<=7.5.17: ^8.0.2
+  tar@<=7.5.18: ^8.0.2
+  tar@<=7.5.2: ^8.0.2
+  tar@<=7.5.20: ^8.0.2
+  tar@<=7.5.3: ^8.0.2
+  tar@<=7.5.9: ^8.0.2
   underscore@<=1.13.7: ^1.13.8
   uuid@<11.1.1: ^11.1.1
   webpack-dev-middleware@<7.4.6: ^7.4.6
